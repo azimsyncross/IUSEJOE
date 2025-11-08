@@ -1,0 +1,54 @@
+/* Import Font - Poppins */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+@import "tailwindcss";
+
+/* FCCMM Light Theme */
+@theme {
+  --font-sans: "Poppins", sans-serif;
+
+  /* Background & text */
+  --color-background: #ffffff;
+  --color-foreground: #1c2a4a; /* main navy */
+
+  /* Cards & popovers */
+  --color-card: #ffffff;
+  --color-card-foreground: #1c2a4a;
+
+  --color-popover: #ffffff;
+  --color-popover-foreground: #1c2a4a;
+
+  /* Primary (deep navy) */
+  --color-primary: #1c2a4a;
+  --color-primary-foreground: #ffffff;
+
+  /* Secondary accent (gold) */
+  --color-secondary: #c5a04e;
+  --color-secondary-foreground: #ffffff;
+
+  /* Accent olive green */
+  --color-accent: #7c8f3a;
+  --color-accent-foreground: #ffffff;
+
+  /* Muted */
+  --color-muted: #f3f4f6;
+  --color-muted-foreground: #9aa1a9;
+
+  /* Destructive */
+  --color-destructive: #ef4444;
+  --color-destructive-foreground: #ffffff;
+
+  /* Border & rings */
+  --color-border: #e2e8f0;
+  --color-input: #ffffff;
+  --color-ring: #1c2a4a;
+
+  /* Radius */
+  --radius: 0.5rem;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
